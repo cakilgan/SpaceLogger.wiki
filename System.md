@@ -65,7 +65,7 @@ public class FileLogChannel extends LogChannel {
 
 // Initializing and using the LogChannel
 LogChannel channel = new FileLogChannel("FileLogger");
-channel.push(new LogMessage<>("Test message", LogPriority.HIGH));
+channel.push(new LogMessage<>("Test message", LogPriority.TRASH));
 channel.close();
 ```
 # LogChannelProcessor
